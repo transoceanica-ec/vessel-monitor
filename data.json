@@ -82,15 +82,15 @@
       "zarpe": "10 / 20:00",
       "zarpe_prev": null,
       "co_dry": "10 / 00:30\nDRY&REEFER",
-      "co_dry_prev": "POR CONFIRMAR",
+      "co_dry_prev": null,
       "co_dry_past": false,
       "co_rf": "10 / 00:30\nDRY&REEFER",
-      "co_rf_prev": "POR CONFIRMAR",
+      "co_rf_prev": null,
       "co_rf_past": false,
       "mrn": "CEC202678120672",
       "fuente": "AMC",
-      "status": "mod",
-      "nota": "Cut Off DRY: POR CONFIRMAR → 10 / 00:30\nDRY&REEFER | Cut Off Reefer: POR CONFIRMAR → 10 / 00:30\nDRY&REEFER"
+      "status": "ok",
+      "nota": null
     },
     {
       "id": 5,
@@ -128,15 +128,15 @@
       "zarpe": "12 / 15:00",
       "zarpe_prev": null,
       "co_dry": "11 / 03:00 DRY\n11 / 07:00 REEFER",
-      "co_dry_prev": "10 / 03:00 DRY\n10 / 07:00 REEFER",
+      "co_dry_prev": null,
       "co_dry_past": false,
       "co_rf": "11 / 03:00 DRY\n11 / 07:00 REEFER",
-      "co_rf_prev": "10 / 03:00 DRY\n10 / 07:00 REEFER",
+      "co_rf_prev": null,
       "co_rf_past": false,
       "mrn": "CEC2026ONEU0062",
       "fuente": "AMC",
-      "status": "mod",
-      "nota": "Cut Off DRY: 10 / 03:00 DRY\n10 / 07:00 REEFER → 11 / 03:00 DRY\n11 / 07:00 REEFER | Cut Off Reefer: 10 / 03:00 DRY\n10 / 07:00 REEFER → 11 / 03:00 DRY\n11 / 07:00 REEFER"
+      "status": "ok",
+      "nota": null
     },
     {
       "id": 7,
@@ -691,7 +691,7 @@
       "nota": null
     }
   ],
-  "updated_at": "2026-12-08T22:06:22.866851",
+  "updated_at": "2026-12-09T12:31:50.354863",
   "sources": {
     "amc_url": "https://ec.cargoamc.com/LinkClick.aspx?fileticket=cYUyrp3IjlA%3d&tabid=172&portalid=1",
     "one_sheet": "https://docs.google.com/spreadsheets/d/18vsHilT2cRxeMY3HamN63BGcSBTakEiHzgqB5vtdNWg"
